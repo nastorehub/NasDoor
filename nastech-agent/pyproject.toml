@@ -100,7 +100,7 @@ dependencies = [
   # libs required for the codecs we use, so it's safe to ship in the base
   # install rather than gating it behind an extra + a mid-session lazy install
   # (which deadlocked the CLI under prompt_toolkit — see #40490).
-  "Pillow==12.2.0",
+  "Pillow==13.0.0",
   # `packaging` is imported directly on three production paths but was never
   # declared, so it only reached users transitively. The slim Docker image
   # ships without it — without it Hindsight's _meets_minimum_version disables
