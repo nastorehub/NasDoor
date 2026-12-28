@@ -69,7 +69,7 @@ importers:
         version: 0.12.3(@types/dom-mediacapture-record@1.0.22)(react@19.2.0)
       '@elevenlabs/react-native':
         specifier: ^0.5.12
-        version: 0.5.12(@livekit/react-native-webrtc@137.0.3(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(@livekit/react-native@2.12.0(@livekit/react-native-webrtc@137.0.3(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-dom@19.3.1(react@19.2.0))(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)(tslib@2.8.1))(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)
+        version: 0.5.12(@livekit/react-native-webrtc@150.2.0(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(@livekit/react-native@3.2.0(@livekit/react-native-webrtc@150.2.0(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-dom@19.3.1(react@19.2.0))(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)(tslib@2.9.1))(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)
       '@expo/ui':
         specifier: ~55.0.17
         version: 55.0.17(expo@55.0.32)(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)
@@ -80,14 +80,14 @@ importers:
         specifier: 2.0.0-beta.3
         version: 2.0.0-beta.3(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)
       '@livekit/react-native':
-        specifier: ^2.11.0
-        version: 2.12.0(@livekit/react-native-webrtc@137.0.3(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-dom@19.3.1(react@19.2.0))(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)(tslib@2.8.1)
+        specifier: ^3.2.0
+        version: 3.2.0(@livekit/react-native-webrtc@150.2.0(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-dom@19.3.1(react@19.2.0))(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)(tslib@2.9.1)
       '@livekit/react-native-expo-plugin':
         specifier: ^1.0.2
-        version: 1.2.0(@livekit/react-native-webrtc@137.0.3(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(@livekit/react-native@2.12.0(@livekit/react-native-webrtc@137.0.3(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-dom@19.3.1(react@19.2.0))(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)(tslib@2.8.1))(expo@55.0.32)(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)
+        version: 1.2.0(@livekit/react-native-webrtc@150.2.0(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(@livekit/react-native@3.2.0(@livekit/react-native-webrtc@150.2.0(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-dom@19.3.1(react@19.2.0))(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)(tslib@2.9.1))(expo@55.0.32)(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)
       '@livekit/react-native-webrtc':
-        specifier: ^137.0.3
-        version: 137.0.3(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))
+        specifier: ^150.2.0
+        version: 150.2.0(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))
       '@lottiefiles/dotlottie-react':
         specifier: ^0.21.1
         version: 0.21.1(react@19.2.0)
@@ -165,10 +165,10 @@ importers:
         version: 10.0.0
       '@uiw/react-codemirror':
         specifier: ^4.25.11
-        version: 4.25.15(@babel/runtime@7.29.7)(@codemirror/autocomplete@6.20.3)(@codemirror/language@6.12.4)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.0)(@codemirror/state@6.7.1)(@codemirror/theme-one-dark@6.1.3)(@codemirror/view@6.43.6)(codemirror@6.0.2)(react-dom@19.3.1(react@19.2.0))(react@19.2.0)
+        version: 4.25.16(@babel/runtime@7.29.7)(@codemirror/autocomplete@6.20.3)(@codemirror/language@6.12.4)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.0)(@codemirror/state@6.7.1)(@codemirror/theme-one-dark@6.1.3)(@codemirror/view@6.43.6)(codemirror@6.0.2)(react-dom@19.3.1(react@19.2.0))(react@19.2.0)
       axios:
         specifier: ^1.22.0
-        version: 1.22.0
+        version: 1.23.0
       color:
         specifier: ^5.0.3
         version: 5.0.3
@@ -333,7 +333,7 @@ importers:
         version: 55.0.20(expo@55.0.32)(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))
       fast-deep-equal:
         specifier: ^3.1.3
-        version: 3.1.3
+        version: 3.1.5
       fuse.js:
         specifier: ^7.5.0
         version: 7.5.0
@@ -450,7 +450,7 @@ importers:
         version: 1.4.0
       rn-encryption:
         specifier: ^2.5.0
-        version: 2.5.0(@babel/core@7.29.21)(@types/babel__core@7.20.5)(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)(rollup@4.62.0)(tslib@2.8.1)(typescript@5.9.3)
+        version: 2.5.0(@babel/core@7.29.21)(@types/babel__core@7.20.5)(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)(rollup@4.62.0)(tslib@2.9.1)(typescript@5.9.3)
       socket.io-client:
         specifier: ^4.8.3
         version: 4.8.4
@@ -1773,14 +1773,14 @@ packages:
     resolution: {integrity: sha512-EbxYllZ7/ozONVZd425cm4XnolfW+AmSFT5aP7Jdno6oc3WrYQcHz2CO20z/2rwWwYgztmV2PXvYH+BQ8YFjqg==}
     hasBin: true
 
-  '@floating-ui/core@1.7.5':
-    resolution: {integrity: sha512-1Ih4WTWyw0+lKyFMcBHGbb5U5FtuHJuujoyyr5zTaWS5EYMeT6Jb2AuDeftsCsEuchO+mM2ij5+q9crhydzLhQ==}
+  '@floating-ui/core@1.8.1':
+    resolution: {integrity: sha512-ICELHXRERaMRzWhB8/3NbOyS+2C/bCmb1xblaZnXoI8Uv5L1vRLtw7ZHKKWC3OXstsWfBxQQRYFWnJbE4pR1lA==}
 
-  '@floating-ui/dom@1.7.4':
-    resolution: {integrity: sha512-OOchDgh4F2CchOX94cRVqhvy7b3AFb+/rQXyswmzmGakRfkMgoWVjfnLWkRirfLEfuD4ysVW16eXzwt3jHIzKA==}
+  '@floating-ui/dom@1.8.0':
+    resolution: {integrity: sha512-yXSrzeHZBTZadLOlfyhCkJHNeLJnHRnRInwdZ40L7ZiaAtrBwoYlsDrX3v5zB1Utk7CLfzcOVnVVWoXEky7Ceg==}
 
-  '@floating-ui/utils@0.2.11':
-    resolution: {integrity: sha512-RiB/yIh78pcIxl6lLMG0CgBXAZ2Y0eVHqMPYugu+9U0AeT6YBeiJpf7lbdJNIugFP5SIjwNRgo4DhR1Qxi26Gg==}
+  '@floating-ui/utils@0.2.13':
+    resolution: {integrity: sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==}
 
   '@iconify/types@2.0.0':
     resolution: {integrity: sha512-+wluvCrRhXrhyOmRDJ3q8mux9JkKy5SJ/v8ol2tu4FVjyYvtEzkc/3pK15ET6RKg4b4w4BmTk1+gsCUhf21Ykg==}
@@ -1903,19 +1903,19 @@ packages:
   '@lezer/yaml@1.1.0':
     resolution: {integrity: sha512-BQYEPmT/2aOJM5mJ0dwDmGp33CyQb9XBAEh389zSnsvO/4WgPx1HGNqz5ZwP8hYkZaDNf757XyHIjAf2gUu49w==}
 
-  '@livekit/components-core@0.12.13':
-    resolution: {integrity: sha512-DQmi84afHoHjZ62wm8y+XPNIDHTwFHAltjd3lmyXj8UZHOY7wcza4vFt1xnghJOD5wLRY58L1dkAgAw59MgWvw==}
+  '@livekit/components-core@0.12.17':
+    resolution: {integrity: sha512-DhpVOojgl9eC+jVnnuPGGq/ijlqi5XgpZqCj/G+ijujc44UyZEprSUStjDG0ai6ymBlJics3XKLDLLtihCxssg==}
     engines: {node: '>=18'}
     peerDependencies:
-      livekit-client: ^2.17.2
+      livekit-client: ^2.20.1
       tslib: ^2.6.2
 
-  '@livekit/components-react@2.9.21':
-    resolution: {integrity: sha512-6hU9VucJJL+gAhilNGe4MBCDCZVk64qyjP9Ck86krvOIdVU76WeWksddg1MYUP10AlUwwrfD7davz41pJTcMJw==}
+  '@livekit/components-react@2.9.26':
+    resolution: {integrity: sha512-K0hkEiLwJoN7HjvdlBKUAX/PPyzYTOVrSPxVpsYhoBwCH+v+c4wjOtWuSqZ9y2g+b8tDcxJ6Z4iwiy/+94X94Q==}
     engines: {node: '>=18'}
     peerDependencies:
-      '@livekit/krisp-noise-filter': ^0.2.12 || ^0.3.0
-      livekit-client: ^2.18.2
+      '@livekit/krisp-noise-filter': ^0.2.12 || ^0.3.0 || ^0.4.0
+      livekit-client: ^2.20.1
       react: 19.2.0
       react-dom: '>=18'
       tslib: ^2.6.2
@@ -1938,17 +1938,17 @@ packages:
       react: 19.2.0
       react-native: '*'
 
-  '@livekit/react-native-webrtc@137.0.3':
-    resolution: {integrity: sha512-vfg2w/lMLNIRsIkRO0HWo6aTzkpCiBsgtHuvuIf3QF2pMgCK1w206nmrb4ATlv7v0Xu8e+/q/22gBRdsyIV4Aw==}
+  '@livekit/react-native-webrtc@150.2.0':
+    resolution: {integrity: sha512-kte4P8ghTItxXCuoAG5J+ZC5fw2+AegnAYRmMOvSBjvBUPcDa7nHMt3dnPYb61s+6FvVVfJL+Rwjv4Rha9J5CQ==}
     peerDependencies:
       react-native: '>=0.60.0'
 
-  '@livekit/react-native@2.12.0':
-    resolution: {integrity: sha512-6n4PQr22vtbl6WL6QbLVCLzM5/bCdTt+hHUyMecL8AheEuypVwbhMe5Vj7UuxOeyNojqXdgi2yRWGhB9WH4Gxg==}
+  '@livekit/react-native@3.2.0':
+    resolution: {integrity: sha512-Y9+Ff+EFs6AMzAEuUl6AC5iryVqtxYz48Ckw4Tb+Aq4foh3lvm5RFNL3zTmGJNoIFQcjFV8VdA/woGNohW032Q==}
     engines: {node: '>=20'}
     peerDependencies:
-      '@livekit/react-native-webrtc': ^144.1.2
-      livekit-client: ^2.19.0
+      '@livekit/react-native-webrtc': ^150.2.0
+      livekit-client: ^2.20.0
       react: 19.2.0
       react-native: '*'
 
@@ -3016,8 +3016,8 @@ packages:
   '@types/yargs@17.0.35':
     resolution: {integrity: sha512-qUHkeCyQFxMXg79wQfTtfndEC+N9ZZg76HJftDJp+qH2tV7Gj4OJi7l+PiWwJ+pWtW8GwSmqsDj/oymhrTWXjg==}
 
-  '@uiw/codemirror-extensions-basic-setup@4.25.15':
-    resolution: {integrity: sha512-5/905OG/CfrNnly8c8rboTz9/HDY0CKBvoEaPxQECHrdb3zQb+T0ly+NvbXQGigbAKzDsXkGH5zJJCeK4TIqSQ==}
+  '@uiw/codemirror-extensions-basic-setup@4.25.16':
+    resolution: {integrity: sha512-4erxW0j8McdzNV5s5IF0oSLvrh91blG1iv80cwOhLxX7lGkQF6J9bJCxV26yNSswkZafwKq4gjsRudJavVbAEg==}
     peerDependencies:
       '@codemirror/autocomplete': '>=6.0.0'
       '@codemirror/commands': '>=6.0.0'
@@ -3027,8 +3027,8 @@ packages:
       '@codemirror/state': '>=6.0.0'
       '@codemirror/view': '>=6.0.0'
 
-  '@uiw/react-codemirror@4.25.15':
-    resolution: {integrity: sha512-bytmsf4/pDCV2SI4vp3PVJtfC4LbcBLgVrTQw7qgQEGvckQmx1IEpbrSWuBYm6GpIUmcRTZxyQCQ0vE0I8EyuA==}
+  '@uiw/react-codemirror@4.25.16':
+    resolution: {integrity: sha512-+0rd4NRUuDlmAT7rKNvweNygc0zKvqGhQzioth2TReBhXiKJcnTyeX/KuXFHTQgtHoAWSrVfpWeSsFiKi8dufA==}
     peerDependencies:
       '@babel/runtime': '>=7.11.0'
       '@codemirror/state': '>=6.0.0'
@@ -3175,8 +3175,8 @@ packages:
     resolution: {integrity: sha512-LHE+8BuR7RYGDKvnrmcuSq3tDcKv9OFEXQt/HpbZhY7V6h0zlUXutnAD82GiFx9rdieCMjkvtcsPqBwgUl1Iiw==}
     engines: {node: '>= 0.4'}
 
-  array.prototype.at@1.1.3:
-    resolution: {integrity: sha512-TX4J1Uig4skvpOakrvP8q/uyhUj+ZDNmQoZpHf3MsKTrXcMHDPrgJlpv2nRJMfANrsmhg1JoOGrg3yOp209SWg==}
+  array.prototype.at@1.2.0:
+    resolution: {integrity: sha512-eBubX7uN4b+iGRTpRu2KeuIl1nYgOYrnZmUq+EVIsVF9oFT/aW4qDzMVESUMW0xdvNbrC1OlTZSvG+VrmpJLKA==}
     engines: {node: '>= 0.4'}
 
   array.prototype.map@1.0.8:
@@ -3205,8 +3205,8 @@ packages:
     resolution: {integrity: sha512-wvUjBtSGN7+7SjNpq/9M2Tg350UZD3q62IFZLbRAR1bSMlCo1ZaeW+BJ+D090e4hIIZLBcTDWe4Mh4jvUDajzQ==}
     engines: {node: '>= 0.4'}
 
-  axios@1.22.0:
-    resolution: {integrity: sha512-lVasoE0YvI6ep7jo1dAsukB7lV6VO7uqQZv03ylIc4g7Y2Vamnl0Fim+EBPgp24gUPgqbDXRAMvynAW4KK119g==}
+  axios@1.23.0:
+    resolution: {integrity: sha512-S/cGPf+AbgUwF3JU0/oGMEcYCKIcO7srHhHN+Y72g1cP/3pk/S0a7jF8plEXjc+d4QxmTshmK3m7tvSYnEYuCQ==}
 
   babel-jest@29.7.0:
     resolution: {integrity: sha512-BrvGY3xZSwEcCzKvKsCi2GgHqDqsYkOP4/by5xCgIwGXQxIEh+8ew3gmrE1y7XRR6LHZIj6yLYnUi/mm2KXKBg==}
@@ -4048,8 +4048,8 @@ packages:
     resolution: {integrity: sha512-d9T8ucsEhh8Bi1woXCf+TIKDIROLG5WCkxg8geBCbvk22kzwC5G2OnXVMO6FUsvQlgUUXQ2itephWDLqDzbeCw==}
     engines: {node: '>= 0.4'}
 
-  es-to-primitive@1.3.1:
-    resolution: {integrity: sha512-CxN9N56HYfd2m/acc/NOFrZQsN9kU4eh+2kk6A707Kz1krH8tKmfrs5RnftB8WNX80T0NS7vSQsDOlg23diR2g==}
+  es-to-primitive@1.3.4:
+    resolution: {integrity: sha512-yPDz7wqpg1/mmHLmS3tcfTfbw5f1eryXvyghYBffGdERwe+mV7ZcWzTR8LR17Kvqt3qfPurjlonmnq3MKXIOXw==}
     engines: {node: '>= 0.4'}
 
   es-toolkit@1.47.1:
@@ -4555,8 +4555,8 @@ packages:
   exponential-backoff@3.1.3:
     resolution: {integrity: sha512-ZgEeZXj30q+I0EN+CbSSpIyPaJ5HVQD18Z1m+u1FXbAeT94mr1zw50q4q6jiiC447Nl/YTcIYSAftiGqetwXCA==}
 
-  fast-deep-equal@3.1.3:
-    resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
+  fast-deep-equal@3.1.5:
+    resolution: {integrity: sha512-FtbypQDYF6ec2oKHa0VSv9i/6OLyorn5YhL0q72e4VVu8Inec6UaCbRBhvEVluXXr6JO3Y/612ajh9VnS1N2wQ==}
 
   fast-glob@3.3.3:
     resolution: {integrity: sha512-7MptL8U0cqcFdzIzwOTHoilX9x5BrNqye7Z/LuC7kCMRio1EMSyqRK3BEAUD7sXRq4iT4AzTVuZdhgQ2TCvYLg==}
@@ -4968,8 +4968,8 @@ packages:
     resolution: {integrity: sha512-evOr8xfXKxE6qSR0hSXL2r3sd7ALj8+7jQEUvPYcm5sgZFdJ+AYzT6yNmJenvIYQBgIGwfwz08sL8zoL7yq2BA==}
     engines: {node: '>= 0.4'}
 
-  is-data-view@1.0.2:
-    resolution: {integrity: sha512-RKtWF8pGmS87i2D6gqQu/l7EYRlVdfzemCJN/P3UOs//x1QE7mfhvzHIApBTRf7axvT6DMGwSwBXYCT0nfB9xw==}
+  is-data-view@1.0.3:
+    resolution: {integrity: sha512-S6GyzbMh57fT6hRt6C6E9mRQFkt5GFoXjHNb1ZjP07qkaj4QqFuvPtsMDLOy94KcbqlH44x7ikUEOXuRn+c3lQ==}
     engines: {node: '>= 0.4'}
 
   is-date-object@1.1.0:
@@ -5136,6 +5136,9 @@ packages:
 
   jose@6.2.3:
     resolution: {integrity: sha512-YYVDInQKFJfR/xa3ojUTl8c2KoTwiL1R5Wg9YCydwH0x0B9grbzlg5HC7mMjCtUJjbQ/YnGEZIhI5tCgfTb4Hw==}
+
+  jose@6.3.1:
+    resolution: {integrity: sha512-mk93iX+xGxYGLrE4ClUZQ7ejfBIr6BO8ZZJ0/sFHlMAA1lJJRkVTN1eOOf+OWHvX6d0yEAixxyPOE7P6oZhOEg==}
 
   js-tokens@4.0.0:
     resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
@@ -5327,10 +5330,6 @@ packages:
   log-symbols@2.2.0:
     resolution: {integrity: sha512-VeIAFslyIerEJLXHziedo2basKbMKtTw3vfn5IzG0XTjhAVEJyNHnL2p7vc+wBDSdQuUpNw3M2u6xb9QsAY5Eg==}
     engines: {node: '>=4'}
-
-  loglevel@1.9.1:
-    resolution: {integrity: sha512-hP3I3kCrDIMuRwAwHltphhDM1r8i55H33GgqjXbrisuJhF4kRhW1dNuxsRklp4bXl8DSdLaNLuiL4A/LWRfxvg==}
-    engines: {node: '>= 0.6.0'}
 
   loglevel@1.9.2:
     resolution: {integrity: sha512-HgMmCqIJSAKqo68l0rS2AanEWfkxaZ5wNiEFb5ggm08lDs9Xl2KxBlX3PTcaD2chBM1gXAYf491/M2Rv8Jwayg==}
@@ -5706,8 +5705,8 @@ packages:
     resolution: {integrity: sha512-RSn9F68PjH9HqtltsSnqYC1XXoWe9Bju5+213R98cNGttag9q9yAOTzdbsqvIa7aNm5WffBZFpWYr2aWrklWAw==}
     engines: {node: '>= 6'}
 
-  object-inspect@1.13.4:
-    resolution: {integrity: sha512-W67iLl4J2EXEGTbfeHCffrjDfitvLANg0UlX3wFUUSTx92KXRFegMHUVgSqE+wvhAbi4WqjGg9czysTV2Epbew==}
+  object-inspect@1.14.0:
+    resolution: {integrity: sha512-IVgHNlp/jwQX271+Xzoq9LZNTWXxZK+cEOrGBOBxXNbn7fapnZ+Ts6TVMgNOuAezwG2wdtnMX97tTPK6VEnuOQ==}
     engines: {node: '>= 0.4'}
 
   object-is@1.1.6:
@@ -5759,8 +5758,8 @@ packages:
     resolution: {integrity: sha512-eNwHudNbO1folBP3JsZ19v9azXWtQZjICdr3Q0TDPIaeBQ3mXLrh54wM+er0+hSp+dWKf+Z8KM58CYzEyIYxYg==}
     engines: {node: '>=6'}
 
-  own-keys@1.0.1:
-    resolution: {integrity: sha512-qFOyK5PjiWZd+QQIh+1jhdb9LpxTF0qs7Pm8o5QHYZ0M3vKqSqzsZaEB6oWlxZ+q2sJBMI/Ktgd2N5ZwQoRHfg==}
+  own-keys@1.0.2:
+    resolution: {integrity: sha512-19YVAg7T+WTrxggPukVq7DjTv6+PJ867TmhCvBsYwmbFCsZd344rq2Ld1p0wo8f8Qrrhgp82c6FJRqdXWtSEhg==}
     engines: {node: '>= 0.4'}
 
   p-cancelable@2.1.1:
@@ -6921,6 +6920,9 @@ packages:
   tslib@2.8.1:
     resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
 
+  tslib@2.9.1:
+    resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
+
   tsx@4.23.16:
     resolution: {integrity: sha512-AdAQF29QXfohymtFo7DAJVTfkiWrfPNVxlfs0vrS9Sly/FZfPBJRG308k51LNHY6lxPCdjIlxKwCGVY2kyqmKA==}
     engines: {node: '>=18.0.0'}
@@ -6955,8 +6957,8 @@ packages:
     resolution: {integrity: sha512-BaXgOuIxz8n8pIq3e7Atg/7s+DpiYrxn4vdot3w9KbnBhcRQq6o3xemQdIfynqSeXeDrF32x+WvfzmOjPiY9lg==}
     engines: {node: '>= 0.4'}
 
-  typed-array-byte-offset@1.0.4:
-    resolution: {integrity: sha512-bTlAFB/FBYMcuX81gbL4OcpH5PmlFHqlCCpAl8AlEzMz5k53oNDvN8p1PNOWLEmI2x4orp3raOFB51tv9X+MFQ==}
+  typed-array-byte-offset@1.0.5:
+    resolution: {integrity: sha512-0FHJvLPqZ7KJzp17O13jfsAjsqazgrxBu2zEK95PmUz8lv2+GjRuxUInCr2Rk9Dms3ihN21zJ929ZO43yJ95QQ==}
     engines: {node: '>= 0.4'}
 
   typed-array-length@1.0.8:
@@ -7241,8 +7243,8 @@ packages:
   web-secure-encryption@1.0.3:
     resolution: {integrity: sha512-ojuAezi0s3CFpZyJfKllYBVYRRbXOVXgnL0GJGwR4OUphKwX4HSkefBRW6SbYorZMe5rNjc7/0yxaMSpuaY4KQ==}
 
-  web-streams-polyfill@4.3.0:
-    resolution: {integrity: sha512-/Gnggvj9oSrEvJbDyyPtAnxBt5fGQM2iWOKQNu7ie1OxDgK40iZpyV3TKaRiEzVj1oA1UxKnEy9XPXh6PW3eVw==}
+  web-streams-polyfill@4.5.1:
+    resolution: {integrity: sha512-pFmV/G8K9uKW3I3xx3vqpKYLBer7K1wZej5uU66zhtjzG1bfE6e+OHNxhmGb9UsXe+geX4/lndxJDgs7wbYO9g==}
     engines: {node: '>= 8'}
 
   webidl-conversions@5.0.0:
@@ -7290,8 +7292,8 @@ packages:
   which-module@2.0.1:
     resolution: {integrity: sha512-iBdZ57RDvnOR9AGBhML2vFZf7h8vmBjhoaZqODJBFWHVtKkDmKuHai3cx5PgVMrX5YDNp27AofYbAwctSS+vhQ==}
 
-  which-typed-array@1.1.22:
-    resolution: {integrity: sha512-fvO4ExWMFsqyhG3AiPAObMuY1lxaqgYcxbc49CNdWDDECOJNgQyvsOWVwbZc+qf3rzRtxojBK+CMEv0Ld5CYpw==}
+  which-typed-array@1.1.24:
+    resolution: {integrity: sha512-wk4Mf4pR5mRP7eYuuTBCIQ9d0ud2Fv2jRLQpfgnRjbOxAFHmjKFValgTpitVKzJJS8ajnYQV2Du1SZ8j6b/EUQ==}
     engines: {node: '>= 0.4'}
 
   which@2.0.2:
@@ -8371,11 +8373,11 @@ snapshots:
     transitivePeerDependencies:
       - '@types/dom-mediacapture-record'
 
-  '@elevenlabs/react-native@0.5.12(@livekit/react-native-webrtc@137.0.3(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(@livekit/react-native@2.12.0(@livekit/react-native-webrtc@137.0.3(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-dom@19.3.1(react@19.2.0))(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)(tslib@2.8.1))(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)':
+  '@elevenlabs/react-native@0.5.12(@livekit/react-native-webrtc@150.2.0(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(@livekit/react-native@3.2.0(@livekit/react-native-webrtc@150.2.0(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-dom@19.3.1(react@19.2.0))(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)(tslib@2.9.1))(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)':
     dependencies:
       '@elevenlabs/types': 0.6.1
-      '@livekit/react-native': 2.12.0(@livekit/react-native-webrtc@137.0.3(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-dom@19.3.1(react@19.2.0))(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)(tslib@2.8.1)
-      '@livekit/react-native-webrtc': 137.0.3(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))
+      '@livekit/react-native': 3.2.0(@livekit/react-native-webrtc@150.2.0(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-dom@19.3.1(react@19.2.0))(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)(tslib@2.9.1)
+      '@livekit/react-native-webrtc': 150.2.0(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))
       livekit-client: 2.26.3(@types/dom-mediacapture-record@1.0.22)
       react: 19.2.0
       react-native: 0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)
@@ -8976,16 +8978,16 @@ snapshots:
       chalk: 4.1.2
       js-yaml: 4.3.2
 
-  '@floating-ui/core@1.7.5':
+  '@floating-ui/core@1.8.1':
     dependencies:
-      '@floating-ui/utils': 0.2.11
+      '@floating-ui/utils': 0.2.13
 
-  '@floating-ui/dom@1.7.4':
+  '@floating-ui/dom@1.8.0':
     dependencies:
-      '@floating-ui/core': 1.7.5
-      '@floating-ui/utils': 0.2.11
+      '@floating-ui/core': 1.8.1
+      '@floating-ui/utils': 0.2.13
 
-  '@floating-ui/utils@0.2.11': {}
+  '@floating-ui/utils@0.2.13': {}
 
   '@iconify/types@2.0.0': {}
 
@@ -9183,24 +9185,24 @@ snapshots:
       '@lezer/highlight': 1.2.3
       '@lezer/lr': 1.4.10
 
-  '@livekit/components-core@0.12.13(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(tslib@2.8.1)':
+  '@livekit/components-core@0.12.17(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(tslib@2.9.1)':
     dependencies:
-      '@floating-ui/dom': 1.7.4
+      '@floating-ui/dom': 1.8.0
       livekit-client: 2.26.3(@types/dom-mediacapture-record@1.0.22)
-      loglevel: 1.9.1
+      loglevel: 1.9.2
       rxjs: 7.8.2
-      tslib: 2.8.1
+      tslib: 2.9.1
 
-  '@livekit/components-react@2.9.21(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-dom@19.3.1(react@19.2.0))(react@19.2.0)(tslib@2.8.1)':
+  '@livekit/components-react@2.9.26(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-dom@19.3.1(react@19.2.0))(react@19.2.0)(tslib@2.9.1)':
     dependencies:
-      '@livekit/components-core': 0.12.13(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(tslib@2.8.1)
+      '@livekit/components-core': 0.12.17(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(tslib@2.9.1)
       clsx: 2.1.1
       events: 3.3.0
-      jose: 6.2.3
+      jose: 6.3.1
       livekit-client: 2.26.3(@types/dom-mediacapture-record@1.0.22)
       react: 19.2.0
       react-dom: 19.3.1(react@19.2.0)
-      tslib: 2.8.1
+      tslib: 2.9.1
       usehooks-ts: 3.1.1(react@19.2.0)
 
   '@livekit/mutex@1.1.1': {}
@@ -9209,15 +9211,15 @@ snapshots:
     dependencies:
       '@bufbuild/protobuf': 1.10.1
 
-  '@livekit/react-native-expo-plugin@1.2.0(@livekit/react-native-webrtc@137.0.3(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(@livekit/react-native@2.12.0(@livekit/react-native-webrtc@137.0.3(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-dom@19.3.1(react@19.2.0))(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)(tslib@2.8.1))(expo@55.0.32)(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)':
+  '@livekit/react-native-expo-plugin@1.2.0(@livekit/react-native-webrtc@150.2.0(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(@livekit/react-native@3.2.0(@livekit/react-native-webrtc@150.2.0(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-dom@19.3.1(react@19.2.0))(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)(tslib@2.9.1))(expo@55.0.32)(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)':
     dependencies:
-      '@livekit/react-native': 2.12.0(@livekit/react-native-webrtc@137.0.3(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-dom@19.3.1(react@19.2.0))(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)(tslib@2.8.1)
-      '@livekit/react-native-webrtc': 137.0.3(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))
+      '@livekit/react-native': 3.2.0(@livekit/react-native-webrtc@150.2.0(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-dom@19.3.1(react@19.2.0))(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)(tslib@2.9.1)
+      '@livekit/react-native-webrtc': 150.2.0(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))
       expo: 55.0.32(@babel/core@7.29.21)(@expo/dom-webview@55.0.3)(@expo/metro-runtime@55.0.6)(expo-router@55.0.18)(react-dom@19.3.1(react@19.2.0))(react-native-webview@13.16.0(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0))(react-native-worklets@0.7.4(@babel/core@7.29.21)(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0))(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)(typescript@5.9.3)
       react: 19.2.0
       react-native: 0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)
 
-  '@livekit/react-native-webrtc@137.0.3(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))':
+  '@livekit/react-native-webrtc@150.2.0(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))':
     dependencies:
       base64-js: 1.5.1
       debug: 4.3.4
@@ -9225,12 +9227,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@livekit/react-native@2.12.0(@livekit/react-native-webrtc@137.0.3(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-dom@19.3.1(react@19.2.0))(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)(tslib@2.8.1)':
+  '@livekit/react-native@3.2.0(@livekit/react-native-webrtc@150.2.0(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)))(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-dom@19.3.1(react@19.2.0))(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)(tslib@2.9.1)':
     dependencies:
-      '@livekit/components-react': 2.9.21(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-dom@19.3.1(react@19.2.0))(react@19.2.0)(tslib@2.8.1)
+      '@livekit/components-react': 2.9.26(livekit-client@2.26.3(@types/dom-mediacapture-record@1.0.22))(react-dom@19.3.1(react@19.2.0))(react@19.2.0)(tslib@2.9.1)
       '@livekit/mutex': 1.1.1
-      '@livekit/react-native-webrtc': 137.0.3(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))
-      array.prototype.at: 1.1.3
+      '@livekit/react-native-webrtc': 150.2.0(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))
+      array.prototype.at: 1.2.0
       base64-js: 1.5.1
       events: 3.3.0
       livekit-client: 2.26.3(@types/dom-mediacapture-record@1.0.22)
@@ -9240,7 +9242,7 @@ snapshots:
       react-native: 0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)
       react-native-url-polyfill: 3.0.0(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))
       typed-emitter: 2.1.0
-      web-streams-polyfill: 4.3.0
+      web-streams-polyfill: 4.5.1
       well-known-symbols: 4.1.0
     transitivePeerDependencies:
       - '@livekit/krisp-noise-filter'
@@ -9730,7 +9732,7 @@ snapshots:
     dependencies:
       '@react-navigation/routers': 7.6.6
       escape-string-regexp: 4.0.0
-      fast-deep-equal: 3.1.3
+      fast-deep-equal: 3.1.5
       react: 19.2.0
       react-is: 19.3.1
       use-latest-callback: 0.2.6(react@19.2.0)
@@ -9779,7 +9781,7 @@ snapshots:
     dependencies:
       '@react-navigation/core': 7.25.3(react@19.2.0)
       escape-string-regexp: 4.0.0
-      fast-deep-equal: 3.1.3
+      fast-deep-equal: 3.1.5
       nanoid: 3.3.20
       react: 19.2.0
       react-native: 0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)
@@ -9812,14 +9814,14 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@rollup/plugin-typescript@12.3.0(rollup@4.62.0)(tslib@2.8.1)(typescript@5.9.3)':
+  '@rollup/plugin-typescript@12.3.0(rollup@4.62.0)(tslib@2.9.1)(typescript@5.9.3)':
     dependencies:
       '@rollup/pluginutils': 5.4.0(rollup@4.62.0)
       resolve: 1.22.12
       typescript: 5.9.3
     optionalDependencies:
       rollup: 4.62.0
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@rollup/pluginutils@5.4.0(rollup@4.62.0)':
     dependencies:
@@ -10328,7 +10330,7 @@ snapshots:
     dependencies:
       '@types/yargs-parser': 21.0.3
 
-  '@uiw/codemirror-extensions-basic-setup@4.25.15(@codemirror/autocomplete@6.20.3)(@codemirror/commands@6.10.4)(@codemirror/language@6.12.4)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.0)(@codemirror/state@6.7.1)(@codemirror/view@6.43.6)':
+  '@uiw/codemirror-extensions-basic-setup@4.25.16(@codemirror/autocomplete@6.20.3)(@codemirror/commands@6.10.4)(@codemirror/language@6.12.4)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.0)(@codemirror/state@6.7.1)(@codemirror/view@6.43.6)':
     dependencies:
       '@codemirror/autocomplete': 6.20.3
       '@codemirror/commands': 6.10.4
@@ -10338,14 +10340,14 @@ snapshots:
       '@codemirror/state': 6.7.1
       '@codemirror/view': 6.43.6
 
-  '@uiw/react-codemirror@4.25.15(@babel/runtime@7.29.7)(@codemirror/autocomplete@6.20.3)(@codemirror/language@6.12.4)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.0)(@codemirror/state@6.7.1)(@codemirror/theme-one-dark@6.1.3)(@codemirror/view@6.43.6)(codemirror@6.0.2)(react-dom@19.3.1(react@19.2.0))(react@19.2.0)':
+  '@uiw/react-codemirror@4.25.16(@babel/runtime@7.29.7)(@codemirror/autocomplete@6.20.3)(@codemirror/language@6.12.4)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.0)(@codemirror/state@6.7.1)(@codemirror/theme-one-dark@6.1.3)(@codemirror/view@6.43.6)(codemirror@6.0.2)(react-dom@19.3.1(react@19.2.0))(react@19.2.0)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@codemirror/commands': 6.10.4
       '@codemirror/state': 6.7.1
       '@codemirror/theme-one-dark': 6.1.3
       '@codemirror/view': 6.43.6
-      '@uiw/codemirror-extensions-basic-setup': 4.25.15(@codemirror/autocomplete@6.20.3)(@codemirror/commands@6.10.4)(@codemirror/language@6.12.4)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.0)(@codemirror/state@6.7.1)(@codemirror/view@6.43.6)
+      '@uiw/codemirror-extensions-basic-setup': 4.25.16(@codemirror/autocomplete@6.20.3)(@codemirror/commands@6.10.4)(@codemirror/language@6.12.4)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.0)(@codemirror/state@6.7.1)(@codemirror/view@6.43.6)
       codemirror: 6.0.2
       react: 19.2.0
       react-dom: 19.3.1(react@19.2.0)
@@ -10479,14 +10481,14 @@ snapshots:
 
   aria-hidden@1.2.6:
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   array-buffer-byte-length@1.0.2:
     dependencies:
       call-bound: 1.0.4
       is-array-buffer: 3.0.5
 
-  array.prototype.at@1.1.3:
+  array.prototype.at@1.2.0:
     dependencies:
       call-bind: 1.0.9
       define-properties: 1.2.1
@@ -10526,7 +10528,7 @@ snapshots:
     dependencies:
       possible-typed-array-names: 1.1.0
 
-  axios@1.22.0:
+  axios@1.23.0:
     dependencies:
       follow-redirects: 1.16.3
       form-data: 4.0.7
@@ -11247,19 +11249,19 @@ snapshots:
     dependencies:
       call-bound: 1.0.4
       es-errors: 1.3.0
-      is-data-view: 1.0.2
+      is-data-view: 1.0.3
 
   data-view-byte-length@1.0.2:
     dependencies:
       call-bound: 1.0.4
       es-errors: 1.3.0
-      is-data-view: 1.0.2
+      is-data-view: 1.0.3
 
   data-view-byte-offset@1.0.1:
     dependencies:
       call-bound: 1.0.4
       es-errors: 1.3.0
-      is-data-view: 1.0.2
+      is-data-view: 1.0.3
 
   dayjs@1.11.21: {}
 
@@ -11433,7 +11435,7 @@ snapshots:
       es-errors: 1.3.0
       es-object-atoms: 1.1.2
       is-callable: 1.2.7
-      object-inspect: 1.13.4
+      object-inspect: 1.14.0
 
   es-abstract@1.24.2:
     dependencies:
@@ -11449,7 +11451,7 @@ snapshots:
       es-errors: 1.3.0
       es-object-atoms: 1.1.2
       es-set-tostringtag: 2.1.0
-      es-to-primitive: 1.3.1
+      es-to-primitive: 1.3.4
       function.prototype.name: 1.2.0
       get-intrinsic: 1.3.0
       get-proto: 1.0.1
@@ -11463,7 +11465,7 @@ snapshots:
       internal-slot: 1.1.0
       is-array-buffer: 3.0.5
       is-callable: 1.2.7
-      is-data-view: 1.0.2
+      is-data-view: 1.0.3
       is-negative-zero: 2.0.3
       is-regex: 1.2.1
       is-set: 2.0.3
@@ -11472,10 +11474,10 @@ snapshots:
       is-typed-array: 1.1.15
       is-weakref: 1.1.1
       math-intrinsics: 1.1.0
-      object-inspect: 1.13.4
+      object-inspect: 1.14.0
       object-keys: 1.1.1
       object.assign: 4.1.7
-      own-keys: 1.0.1
+      own-keys: 1.0.2
       regexp.prototype.flags: 1.5.4
       safe-array-concat: 1.1.4
       safe-push-apply: 1.0.0
@@ -11487,10 +11489,10 @@ snapshots:
       string.prototype.trimstart: 1.0.8
       typed-array-buffer: 1.0.3
       typed-array-byte-length: 1.0.3
-      typed-array-byte-offset: 1.0.4
+      typed-array-byte-offset: 1.0.5
       typed-array-length: 1.0.8
       unbox-primitive: 1.1.0
-      which-typed-array: 1.1.22
+      which-typed-array: 1.1.24
 
   es-array-method-boxes-properly@1.0.0: {}
 
@@ -11527,9 +11529,10 @@ snapshots:
     dependencies:
       hasown: 2.0.4
 
-  es-to-primitive@1.3.1:
+  es-to-primitive@1.3.4:
     dependencies:
       es-abstract-get: 1.0.0
+      es-define-property: 1.0.1
       es-errors: 1.3.0
       is-callable: 1.2.7
       is-date-object: 1.1.0
@@ -11936,7 +11939,7 @@ snapshots:
       expo-linking: 55.0.17(expo@55.0.32)(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)
       expo-server: 55.0.12
       expo-symbols: 55.0.9(expo-font@55.0.8)(expo@55.0.32)(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)
-      fast-deep-equal: 3.1.3
+      fast-deep-equal: 3.1.5
       invariant: 2.2.4
       nanoid: 3.3.12
       query-string: 7.1.3
@@ -12115,7 +12118,7 @@ snapshots:
 
   exponential-backoff@3.1.3: {}
 
-  fast-deep-equal@3.1.3: {}
+  fast-deep-equal@3.1.5: {}
 
   fast-glob@3.3.3:
     dependencies:
@@ -12580,7 +12583,7 @@ snapshots:
     dependencies:
       hasown: 2.0.4
 
-  is-data-view@1.0.2:
+  is-data-view@1.0.3:
     dependencies:
       call-bound: 1.0.4
       get-intrinsic: 1.3.0
@@ -12660,7 +12663,7 @@ snapshots:
 
   is-typed-array@1.1.15:
     dependencies:
-      which-typed-array: 1.1.22
+      which-typed-array: 1.1.24
 
   is-weakmap@2.0.2: {}
 
@@ -12777,6 +12780,8 @@ snapshots:
   jiti@1.21.7: {}
 
   jose@6.2.3: {}
+
+  jose@6.3.1: {}
 
   js-tokens@4.0.0: {}
 
@@ -12945,8 +12950,6 @@ snapshots:
   log-symbols@2.2.0:
     dependencies:
       chalk: 2.4.2
-
-  loglevel@1.9.1: {}
 
   loglevel@1.9.2: {}
 
@@ -13519,7 +13522,7 @@ snapshots:
 
   object-hash@3.0.0: {}
 
-  object-inspect@1.13.4: {}
+  object-inspect@1.14.0: {}
 
   object-is@1.1.6:
     dependencies:
@@ -13583,8 +13586,9 @@ snapshots:
       strip-ansi: 5.2.0
       wcwidth: 1.0.1
 
-  own-keys@1.0.1:
+  own-keys@1.0.2:
     dependencies:
+      call-bound: 1.0.4
       get-intrinsic: 1.3.0
       object-keys: 1.1.1
       safe-push-apply: 1.0.0
@@ -14117,7 +14121,7 @@ snapshots:
     dependencies:
       react: 19.2.0
       react-style-singleton: 2.2.3(@types/react@19.3.4)(react@19.2.0)
-      tslib: 2.8.1
+      tslib: 2.9.1
     optionalDependencies:
       '@types/react': 19.3.4
 
@@ -14126,7 +14130,7 @@ snapshots:
       react: 19.2.0
       react-remove-scroll-bar: 2.3.8(@types/react@19.3.4)(react@19.2.0)
       react-style-singleton: 2.2.3(@types/react@19.3.4)(react@19.2.0)
-      tslib: 2.8.1
+      tslib: 2.9.1
       use-callback-ref: 1.3.3(@types/react@19.3.4)(react@19.2.0)
       use-sidecar: 1.1.3(@types/react@19.3.4)(react@19.2.0)
     optionalDependencies:
@@ -14141,7 +14145,7 @@ snapshots:
     dependencies:
       get-nonce: 1.0.1
       react: 19.2.0
-      tslib: 2.8.1
+      tslib: 2.9.1
     optionalDependencies:
       '@types/react': 19.3.4
 
@@ -14290,11 +14294,11 @@ snapshots:
     dependencies:
       glob: 7.2.3
 
-  rn-encryption@2.5.0(@babel/core@7.29.21)(@types/babel__core@7.20.5)(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)(rollup@4.62.0)(tslib@2.8.1)(typescript@5.9.3):
+  rn-encryption@2.5.0(@babel/core@7.29.21)(@types/babel__core@7.20.5)(react-native@0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0))(react@19.2.0)(rollup@4.62.0)(tslib@2.9.1)(typescript@5.9.3):
     dependencies:
       react: 19.2.0
       react-native: 0.83.6(@babel/core@7.29.21)(@types/react@19.3.4)(react@19.2.0)
-      web-secure-encryption: 1.0.3(@babel/core@7.29.21)(@types/babel__core@7.20.5)(rollup@4.62.0)(tslib@2.8.1)(typescript@5.9.3)
+      web-secure-encryption: 1.0.3(@babel/core@7.29.21)(@types/babel__core@7.20.5)(rollup@4.62.0)(tslib@2.9.1)(typescript@5.9.3)
     transitivePeerDependencies:
       - '@babel/core'
       - '@types/babel__core'
@@ -14354,7 +14358,7 @@ snapshots:
 
   rxjs@7.8.2:
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   safe-array-concat@1.1.4:
     dependencies:
@@ -14493,27 +14497,27 @@ snapshots:
   side-channel-list@1.0.1:
     dependencies:
       es-errors: 1.3.0
-      object-inspect: 1.13.4
+      object-inspect: 1.14.0
 
   side-channel-map@1.0.1:
     dependencies:
       call-bound: 1.0.4
       es-errors: 1.3.0
       get-intrinsic: 1.3.0
-      object-inspect: 1.13.4
+      object-inspect: 1.14.0
 
   side-channel-weakmap@1.0.2:
     dependencies:
       call-bound: 1.0.4
       es-errors: 1.3.0
       get-intrinsic: 1.3.0
-      object-inspect: 1.13.4
+      object-inspect: 1.14.0
       side-channel-map: 1.0.1
 
   side-channel@1.1.1:
     dependencies:
       es-errors: 1.3.0
-      object-inspect: 1.13.4
+      object-inspect: 1.14.0
       side-channel-list: 1.0.1
       side-channel-map: 1.0.1
       side-channel-weakmap: 1.0.2
@@ -14802,6 +14806,8 @@ snapshots:
 
   tslib@2.8.1: {}
 
+  tslib@2.9.1: {}
+
   tsx@4.23.16:
     dependencies:
       esbuild: 0.28.1
@@ -14840,13 +14846,12 @@ snapshots:
       has-proto: 1.2.0
       is-typed-array: 1.1.15
 
-  typed-array-byte-offset@1.0.4:
+  typed-array-byte-offset@1.0.5:
     dependencies:
       available-typed-arrays: 1.0.7
       call-bind: 1.0.9
       for-each: 0.3.5
       gopd: 1.2.0
-      has-proto: 1.2.0
       is-typed-array: 1.1.15
       reflect.getprototypeof: 1.0.10
 
@@ -14935,7 +14940,7 @@ snapshots:
   use-callback-ref@1.3.3(@types/react@19.3.4)(react@19.2.0):
     dependencies:
       react: 19.2.0
-      tslib: 2.8.1
+      tslib: 2.9.1
     optionalDependencies:
       '@types/react': 19.3.4
 
@@ -14966,7 +14971,7 @@ snapshots:
     dependencies:
       detect-node-es: 1.1.0
       react: 19.2.0
-      tslib: 2.8.1
+      tslib: 2.9.1
     optionalDependencies:
       '@types/react': 19.3.4
 
@@ -15113,12 +15118,12 @@ snapshots:
     dependencies:
       defaults: 1.0.4
 
-  web-secure-encryption@1.0.3(@babel/core@7.29.21)(@types/babel__core@7.20.5)(rollup@4.62.0)(tslib@2.8.1)(typescript@5.9.3):
+  web-secure-encryption@1.0.3(@babel/core@7.29.21)(@types/babel__core@7.20.5)(rollup@4.62.0)(tslib@2.9.1)(typescript@5.9.3):
     dependencies:
       '@babel/preset-typescript': 7.29.7(@babel/core@7.29.21)
       '@reduxjs/toolkit': 2.12.0(react@19.2.0)
       '@rollup/plugin-babel': 6.1.0(@babel/core@7.29.21)(@types/babel__core@7.20.5)(rollup@4.62.0)
-      '@rollup/plugin-typescript': 12.3.0(rollup@4.62.0)(tslib@2.8.1)(typescript@5.9.3)
+      '@rollup/plugin-typescript': 12.3.0(rollup@4.62.0)(tslib@2.9.1)(typescript@5.9.3)
       react: 19.2.0
     transitivePeerDependencies:
       - '@babel/core'
@@ -15129,7 +15134,7 @@ snapshots:
       - tslib
       - typescript
 
-  web-streams-polyfill@4.3.0: {}
+  web-streams-polyfill@4.5.1: {}
 
   webidl-conversions@5.0.0: {}
 
@@ -15181,7 +15186,7 @@ snapshots:
       isarray: 2.0.5
       which-boxed-primitive: 1.1.1
       which-collection: 1.0.2
-      which-typed-array: 1.1.22
+      which-typed-array: 1.1.24
 
   which-collection@1.0.2:
     dependencies:
@@ -15192,7 +15197,7 @@ snapshots:
 
   which-module@2.0.1: {}
 
-  which-typed-array@1.1.22:
+  which-typed-array@1.1.24:
     dependencies:
       available-typed-arrays: 1.0.7
       call-bind: 1.0.9
